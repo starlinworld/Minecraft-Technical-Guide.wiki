@@ -1,3 +1,6 @@
+详情见 [https://github.com/Hailaycraft/Minecraft-Learning-note](https://github.com/Hailaycraft/Minecraft-Learning-note)
+
+
 # Minecraft-textbook 
 ——仿人民教育出版社出版的教科书
 
